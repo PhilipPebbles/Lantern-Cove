@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 196867b9bb1f4d1699a994e9aadf7dbc, type: 3}
+  m_Name: LagoonAudioProfile
+  m_EditorClassIdentifier: Assembly-CSharp::LagoonFishing.LagoonAudioProfile
+  music: {fileID: 8300000, guid: 7de1637e6fe04d0a8812072c03dffeb0, type: 3}
+  oceanAmbience: {fileID: 8300000, guid: 1c04bedfe3b17c74fb92cce1d11e9184, type: 3}
+  boatMovement: {fileID: 8300000, guid: 4f8bd4c2937a5ce47a39567d6b8b3ac5, type: 3}
+  cast: {fileID: 8300000, guid: 8c8fe2d1c81b282408326282f82129c7, type: 3}
+  splash: {fileID: 8300000, guid: 2af4dee4b9392ca44835b93fbbee785e, type: 3}
+  bite: {fileID: 8300000, guid: 6fa4abbcac0587744b9baf0332c19c23, type: 3}
+  reel: {fileID: 8300000, guid: 3d19e3cdcc856b04ab6dd66c01744d1a, type: 3}
+  catchSuccess: {fileID: 8300000, guid: bdbf9b2d37a3b4843b3a0bf3e3615fd3, type: 3}
+  catchFailed: {fileID: 8300000, guid: dc09be2c3c5519d42b7ed584a6356565, type: 3}
+  sellFish: {fileID: 8300000, guid: 072c3d0e42681d44d88cfa243465c530, type: 3}
+  upgradePurchased: {fileID: 8300000, guid: 62a6cd033f486a54bbba53cc840a4e3b, type: 3}
+  menuButton: {fileID: 8300000, guid: a53c8de4abafd054390d45aafc20a905, type: 3}
+  musicGain: 0.19
+  ambienceGain: 0.01
+  boatGain: 0.06
+  effectsGain: 0.18

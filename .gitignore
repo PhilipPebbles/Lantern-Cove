@@ -1,0 +1,37 @@
+# Unity-generated files and local settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Backups/
+/.vscode/
+/.vs/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+Thumbs.db
+.DS_Store
+
+# Third-party originals imported separately
+/Assets/Floreswa/
+/Assets/Floreswa.meta
+/Assets/Audio/mixkit-*.wav
+/Assets/Audio/mixkit-*.wav.meta
+/Assets/Audio/rod_cast_01.wav
+/Assets/Audio/rod_cast_01.wav.meta
+/Assets/Audio/lure_plop_01.wav
+/Assets/Audio/lure_plop_01.wav.meta
+/Assets/Audio/fish_bite_01.wav
+/Assets/Audio/fish_bite_01.wav.meta
+/Assets/Audio/reel_in_01.wav
+/Assets/Audio/reel_in_01.wav.meta
+/Assets/Audio/catch_fanfare_01.wav
+/Assets/Audio/catch_fanfare_01.wav.meta
